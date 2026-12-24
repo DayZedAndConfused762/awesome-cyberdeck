@@ -86,6 +86,7 @@ This is a list of various operating systems.
 
 ## Misc:
 
+- [Astrid OS](https://github.com/ankurCES/astrid-os): Turns an old Pixel 3a phone into a pocket cyberdeck. Open-source Linux system based on Alpine that listens to and maps Wi-Fi, Bluetooth, mobile towers, aircraft and sound, with no attack tools. Has offline street maps, connects to Meshtastic radios and comes with a 3D desktop app for the Mac.
 - [BerryBoot v2.0](https://www.berryterminal.com/doku.php/berryboot): Berryboot is a simple boot selection screen for ARM computers like the Raspberry Pi, that allows you to put multiple Linux distributions on a single SD card.
 - [chilipie-kiosk](https://github.com/jareware/chilipie-kiosk): Easy-to-use Raspberry Pi image for booting directly into full-screen Chrome, with built-in convenience features for unattended operation. Perfect for dashboards and build monitors.
 - [Collapse OS](http://collapseos.org/): Winter is coming and Collapse OS aims to soften the blow. It is a Forth (why Forth?) operating system and a collection of tools and documentation with a single purpose: preserve the ability to program microcontrollers through civilizational collapse.
